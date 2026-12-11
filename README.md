@@ -20,6 +20,7 @@ I focused on the data side. I'm studying Information Systems and I enjoy working
 I used plain SQL rather than an ORM so every query the API runs is visible and easy to explain.
 
 ---
+
 ## How I built this
 
 I want to be honest about my process. I built this project with heavy help
@@ -29,8 +30,8 @@ write the code faster.
 
 I didn't just copy and paste it. I went through the project part by part
 to understand it before committing each piece: the schema and constraints,
-the SQL queries, the fee bug fixes, the API endpoints and the tests. Each
-commit is a part I studied first.
+the SQL queries, the fee bug fixes, the API endpoints and the tests.
+I've studied each part so that I can explain it.
 
 I'm still a beginner at writing code from scratch, and I'm keen to learn.
 A graduate trainee programme, working with experienced engineers on a real
